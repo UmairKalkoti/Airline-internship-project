@@ -1,0 +1,154 @@
+
+/* Navbar formatting */
+body{
+   width: 100%;
+   text-align: center;
+}
+
+.homepage{
+   width: 100%;
+   margin: auto;
+   /* border: 1px solid black; */
+}
+
+
+.nav-outer{
+    font-size: 1rem;
+    padding: 0.7em 0em;
+    background-color: whitesmoke;
+}
+
+.nav-elements{
+    text-align: center;
+    display: flex;
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.sam_logo{
+    display: flex; 
+    align-items: center; 
+    padding: 0px 70px; 
+    font-size: 1.1em;
+}
+
+.sam_logo_bottom{
+    font-size: 0.4em; 
+    font-family: 'Courier New', Courier, monospace; 
+    letter-spacing: 3px;
+}
+
+.nav-login{
+    padding: 0px 70px; 
+    display: flex; 
+    align-items: center;
+}
+
+.nv{
+    font-size: 1rem;
+}
+
+.nv:hover{
+    font-weight: 500;
+}
+
+
+ /* Footer Styling */
+
+ .footersection{
+    margin-top: 1em;
+    background-color: whitesmoke;
+ }
+
+.rw{
+    width: 100%;
+}
+
+ .ftcol{
+    padding: 1em 6em;
+    text-align: center;
+    font-size: 1rem;
+ }
+
+ .ft-social-profiles{
+    border-left:1px solid rgb(180, 180, 180); 
+    border-right:1px solid rgb(180, 180, 180);
+    text-align: center;
+    justify-content: center;
+ }
+
+ .ft-social-icons, .ft-icons{
+    width: 2em;
+    height: 2em;
+    padding: 0.3em;
+    border-radius: 2em;
+    border: 1px solid black;
+    margin: 0px 5px;
+ }
+
+ .ft-social-icons:hover{
+    transform: scale(1.1);
+ }
+
+
+
+ .ftcol-list{
+    border-left: 1px solid rgb(180, 180, 180);
+    width: 40em;
+ }
+
+ .ftlabel{
+    font-size: 1.4em;
+    padding: 0.5em 0em;
+ }
+
+ .ftemailtxtbx{
+    padding: 0.5em 1em;
+    width: 23em;
+    border: 1px solid rgb(193, 193, 193);
+ }
+
+ .ftbtn{
+    background-color: black;
+    padding: 0.5em 1em;
+    color: white;
+    box-shadow: 1px 1px 10px black;
+ }
+
+ .ftlist{
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    justify-content: center;
+    list-style-image: url('icon.png');
+ }
+
+ .ft-list-element{
+    text-decoration: none;
+    color: rgb(94, 94, 94);
+    font-size: 1.03rem;
+    letter-spacing: 0.4px;
+ }
+
+ .ft-copyright-element{
+    text-decoration: none;
+    color: rgb(94, 94, 94);
+    font-size: 1.03rem;
+    letter-spacing: 0.4px;
+    border-right: 1px solid rgb(180, 180, 180);
+    text-align: left;
+ }
+
+ .ft-links{
+    font-size: 1.1em;
+    color: rgb(61, 61, 61);
+ }
+
+ .ft-list-element:hover{
+    color: black;
+    font-weight: 400;
+ }

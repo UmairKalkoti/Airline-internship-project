@@ -1,0 +1,753 @@
+/* hello boy this is the master branch */
+
+/*  media query 1435px for responsive rating wheel 
+*/
+
+/* First Section 1*/
+
+.section1{
+    text-align: center;
+    z-index: -1;
+}
+
+.section1-image-carousel{
+    position: absolute;
+    top: 5em;
+    z-index: -1;
+    width: 100%;
+}
+
+ /* Section 1 Top-part */
+
+ .outer-flight-row{
+    padding: 5em 5.5%;
+    padding-top: 6.5em;
+    padding-bottom: 4em;  
+ }
+
+ .flight-form{
+    width: fit-content;
+    padding: 0px;
+    margin: 0px;
+ }
+
+.flight-row{
+    width: 100%;
+    padding: 0px;
+    margin: 0px;
+}
+
+.flight-rating-box{
+    background: rgba(0, 0, 0, 0.257);
+    border-radius: 1em;
+    border: 3px solid white;
+    backdrop-filter: blur(3px);
+    padding: 15px;
+    width: 27.5em; 
+}
+
+.flight-row-in{
+    padding: 5px;
+    margin: 0px;
+    width: fit-content;
+}
+
+.flight-col{
+    display: flex; 
+    justify-content: left;
+    align-items: center;
+    align-content: center;
+    margin:0px; 
+    padding: 5px; 
+    width: fit-content;
+    height: 3.5em;
+}
+
+.flight-heading{
+    color: white;
+    font-size: 1.5em;
+    font-weight: bold;
+    justify-content: center;
+    font-family: 'Mulish', sans-serif ;
+    padding: 0.15em 0em;
+    letter-spacing: 1px;
+}
+
+.flight-textbox{
+    background-color: transparent;
+    padding: 3px 10px;
+    border: 1px solid white;
+    border-radius: 0px 5px 5px 0px;
+    color: rgb(255, 255, 255);
+    width: 9em;
+    height: 2.7em;
+    /* margin: 0px 0px; */
+}
+
+.flight-textbox::placeholder{
+    color: rgb(217, 217, 217);
+    font-size: 1.02em;
+}
+
+.flight-textbox:focus{
+    outline: none;
+}
+
+.flight-button{
+    background-color: rgb(0, 0, 0);
+    padding: 3px 10px;
+    border: 1px solid white;
+    border-radius: 5px;
+    color: rgb(255, 255, 255);
+    width: 11.7em;
+    height: 2.7em;
+}
+
+.flight-button:hover{
+    box-shadow: 1px 1px 20px rgba(0, 0, 0, 0.204);
+    font-size: 1em;
+}
+
+
+.flight-icons{
+    width: 2.7em;
+    height: 2.7em;
+    border-radius: 5px 0px 0px 5px;
+}
+
+
+
+/* Modal forms formatting */
+.modal-format{
+   padding: 25px;
+   transform: translate(-74px, 0px); 
+   width:fit-content; 
+   background-color: white; 
+   box-shadow: 1px 1px 20px rgba(0, 0, 0, 0.473);
+}
+
+.modelrw{
+    height: 3.5em;
+}
+
+.modelrwB{
+    height: 5em;
+}
+
+.form-footer{
+    line-height: 2.5rem;
+}
+
+.form-button1{
+    border: 0px; 
+    background-color: transparent;
+}
+
+.form-button1:hover{
+    font-weight: 400;
+}
+
+.ck{
+    width: 28px;
+    height: 28px;
+}
+
+.progress{
+    padding: 8px;
+    border-radius: 10px;
+    height: 25px;
+    background-color: rgb(203, 203, 203);
+    box-shadow: 1px 1px 15px rgb(120, 120, 120);
+}
+
+.progress-bar{
+    border-radius: 10px;
+    width: 0%;
+}
+
+.progy{
+    animation-name: progressy;
+    animation-duration: 2s;
+    animation-iteration-count: 1;
+    animation-fill-mode: both;
+}
+
+@keyframes progressy {
+    0%{ width: 0% }
+    100%{ width: 34%}
+}
+
+.progyA{
+    animation-name: progressyA;
+    animation-duration: 3s;
+    animation-iteration-count: 1;
+    animation-fill-mode: both;
+}
+
+@keyframes progressyA {
+    0%{ width: 0% }
+    100%{ width: 67%}
+}
+
+.progyB{
+    animation-name: progressyB;
+    animation-duration: 4s;
+    animation-iteration-count: 1;
+    animation-fill-mode: both;
+}
+
+@keyframes progressyB {
+    0%{ width: 0% }
+    100%{ width: 100%}
+}
+
+
+/* End of the model formatting */
+
+
+/* Start of the checkbox styling */
+.checkboxlabel{
+    border: 1px solid rgb(91, 91, 91);
+    border-radius: 5px;
+    width: 16em;
+    height: 2.5em;
+    overflow: hidden;
+    text-align: left;
+    display: flex;
+    align-content: center;
+    justify-content: left;
+    align-items: center;
+    margin-left: 0px;
+}
+
+.checkboxlabelB{
+    border: 1px solid rgb(91, 91, 91);
+    border-radius: 5px;
+    width: 16em;
+    height: 4em;
+    overflow: hidden;
+    text-align: left;
+    display: flex;
+    align-content: center;
+    justify-content: left;
+    align-items: center;
+    margin-left: 0px;
+}
+
+
+/* Styling the 4th form */
+.textfieldC{
+    border: 1px solid rgb(91, 91, 91);
+    border-radius: 0px 5px 5px 0px;
+    width: 14em;
+    height: 2.5em;
+    overflow: hidden;
+    text-align: left;
+    display: flex;
+    align-content: center;
+    justify-content: left;
+    align-items: center;
+    padding-left: 10px;
+}
+
+.textfieldC:focus{
+    outline: 0px;
+}
+
+.textfieldC::placeholder{
+    /* padding-left: 10px; */
+    color: rgb(50, 50, 50);
+}
+
+.textspanC{
+    width:3em;
+    height: 2.5em;
+    border: 1px solid rgb(41, 41, 41);
+    border-right: 0px;
+    border-radius: 5px 0px 0px 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-right: 0px;
+}
+
+#myCheckboxC{
+    visibility: visible;
+    scale: 1.2;
+    transform: translate(-2px, 1px);
+    border: 2px solid black;
+}
+
+.choicebuttonC{
+    padding: 5px 40px;
+    border-radius: 10px;
+    background: rgb(46, 46, 46); 
+    color: #E1E1E1;
+}
+
+.checkrowC{
+    display: flex; 
+    justify-content: center;
+}
+/* End of the 4th form styling */
+
+.checkspanB{
+    width:3em;
+    height: 4em;
+    border-right: 1px solid rgb(41, 41, 41);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-right: 10px;
+}
+
+.checkrow{
+    display: flex; 
+    justify-content: left;
+}
+
+.checkrowB{
+    display: flex; 
+    justify-content: center;
+}
+
+.fhead{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+}
+
+
+.checkspan{
+    width:2.5em;
+    height: 2.6em;
+    border-right: 1px solid rgb(41, 41, 41);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 10px;
+}
+
+.checkimg{
+    width: 1.5em;
+    padding: 1px;
+    /* border: 2px solid black; */
+}
+
+.choicebutton{
+    padding: 5px 20px;
+    border-radius: 10px;
+    background: rgb(46, 46, 46); 
+    color: #E1E1E1;
+}
+
+.choicebutton:hover{
+    background: rgb(28, 28, 28);
+}
+
+input[type="checkbox"] {
+    /* scale: 2.5;
+    transform: translate(-3px, 0px);
+    background-color: #fff; */
+    visibility: hidden;
+    /* opacity: 0; */
+}
+
+input[type="checkbox"]:checked + label {
+    background-color: rgb(240, 240, 240);
+    color: black;
+    box-shadow: 1px 1px 10px rgb(104, 104, 104);
+  }
+
+input[type="file"] {
+    /* visibility: hidden; */
+    opacity: 0;
+    position: absolute;
+    top: 10em;
+    right: 0em;
+}
+  /* End of the checkbox styling */
+
+
+
+
+/* Section 1 bottom part  */
+.trending-flights{
+    background-color:white;
+    border-radius: 1em;
+    box-shadow: 0px 0px 24px 7px rgba(0, 0, 0, 8%);
+    padding: 1em;
+    padding-bottom: 0.5em;
+    font-size: 1.4em;
+    margin: 1em 6.5%;
+    width: 87%;
+    height: 7em;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.trending-flight-heading{
+    border: 0px;
+    outline: 0px;
+    border-right: 1px solid #E1E1E1;
+    font-family: 'Mulish', sans-serif;
+}
+
+.logo-img{
+    width: 2em;
+    height: 2em;
+    padding: 3px;
+    outline: 0px;
+    border: 1px solid rgb(218, 218, 218);
+    border-radius: 1.5em;
+}
+
+.swiper {
+    width: 100%;
+    height: 100%;
+    margin: 20px auto;
+    background-color: #fff;
+    border-bottom: 0px;
+    outline: 0px;
+  }
+
+  .swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 0px;
+    outline: 0px;
+  }
+
+  .append-buttons {
+    text-align: center;
+    margin-top: 20px;
+  }
+
+  .append-buttons a {
+    display: inline-block;
+    border: 1px solid #007aff;
+    color: #007aff;
+    text-decoration: none;
+    padding: 4px 10px;
+    border-radius: 4px;
+    margin: 0 10px;
+    font-size: 13px;
+  }
+
+
+/* Section 2 styling  */
+.news-image{
+    width: 100%; 
+    height: 5.5em; 
+    border-radius: 0.6em;
+    overflow: hidden;
+}
+
+.news-image:hover{
+    transform: scale(1.2);
+}
+
+.news-icon{
+    width: 1em;
+    height: 1em;
+}
+
+#news-heading{
+   text-decoration: none;
+   color: rgb(77, 77, 77); 
+}
+
+#news-heading:hover{
+    color: black;
+}
+
+.rw2{
+    display: flex; 
+    flex-direction: row; 
+    align-items: center; 
+    justify-content: center;
+    margin: 0px;
+    padding: 0px;
+}
+
+
+
+/* Rating Flight section  */
+.rating-elements{
+width: fit-content;
+display: flex;
+align-items: center;
+justify-content: center;
+opacity: 0;
+}
+.animate__rating{
+    transition-delay: 0s;
+    transition-duration: 2s;
+    transform: rotate(360deg);
+    opacity: 1;
+} 
+
+.rating-elements2{
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+}
+.animate__rating2{
+    transition-delay: 0.5s;
+    transition-duration: 2s;
+    transform: rotate(360deg);
+    opacity: 1;
+} 
+
+.rating-elements3{
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+}
+.animate__rating3{
+    transition-delay: 1s;
+    transition-duration: 2s;
+    transform: rotate(360deg);
+    opacity: 1;
+} 
+
+.rating-center-text{
+    color: aliceblue;
+    transform: translate(0px, -18px);
+    font-size: 1.1em;
+}
+
+.rating-text{
+    position: absolute;
+    width: fit-content;
+    height: 26em;
+    }
+
+.text-content{
+    width: 100%;
+    height: 100%;
+    /* background-color: rgba(0, 255, 255, 0.386); */
+    opacity: 0.99;
+    }
+    
+
+.rating-row{
+    margin: 10px 2px;
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.rating-col{
+    background-color: transparent;
+    display: flex;
+    margin: 0px 10px;
+    /* background-color: green ; */
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    width: fit-content;
+}
+
+.img-rating{
+    width: 8em;
+}
+
+.rating-icons-image{
+width: 1em;
+height: 1em;
+}
+
+.rating-line{
+    padding: 1em 0em;
+}
+
+
+.tr-upx{
+    position: relative;
+    transform: translate(0px, -50px);
+    z-index: -1;
+}
+
+.mgg{
+    padding-top: 1px;
+    padding-bottom: 7px;
+}
+
+
+
+
+
+
+
+/* Blogs Section styling */
+
+.blog-images{
+    border-radius: 1em;
+    width: 100%;
+    height: 100%;
+    /* transform: scaleX(1.117); */
+    /* transform: translate(-20px); */
+}
+
+.blog-col{
+    padding: 0px;
+    overflow: hidden;
+}
+
+
+.blog-images:hover{
+    transition-duration: 0.3s;
+    opacity: 0.8;  
+    transform: scale(1.02);
+}
+
+.blog-row{
+    border: 1px solid rgb(220, 220, 220);
+    border-radius: 1em;
+    /* box-shadow: 20px 20px 20px rgb(220, 220, 220); */
+    margin: 2em 0em; 
+    padding: 0px;
+    height: 15em;
+    overflow-y: hidden;
+    overflow-x: hidden;
+}
+
+.blogy{
+    padding: 1em;
+    background-color: #007aff;
+}
+
+.blog-arrows{
+    height: 1.2em;
+    width: 1.2em;
+}
+
+.rw3{
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    /* text-align: center; */
+    justify-content: center;
+    /* padding-top: 1.5em; */
+}
+
+.blog-heading{
+    font-size: 1.3em;
+    font-weight: 550;
+    padding: 0.3em;
+    font-family: "Mulish", Sans-serif;
+}
+
+.blog-link{
+    color: black;
+    text-decoration: none;
+}
+
+.blog-link:hover{
+    font-size: 1em;
+    color: rgb(0, 0, 0);
+}
+
+.blog-icon2{
+    width: 0.9em;
+    height: 0.9em;
+}
+
+.blog-content{
+    padding:0.3em;
+    font-weight: 200;
+    font-size: 0.88em;
+    font-family: 'Mulish', sans-serif;
+    opacity: 0.5;
+}
+
+.blog-center-content{
+    text-align: center;
+    padding:0.3em;
+    font-weight: 200;
+    font-size: 0.8em;
+    font-family: 'Mulish', sans-serif;
+    opacity: 0.6;
+}
+
+.letter-2{
+    letter-spacing: 2px;
+}
+
+
+/* To set the default arrow icons to transparent colour for blog carousel */
+
+.carousel-control-next-icon {
+   background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='transparent' viewBox='0 0 8 8'%3E%3Cpath d='M1.5 0l-1.5 1.5 3.5 3.5-3.5 3.5 1.5 1.5 4-4-4-4z'/%3E%3C/svg%3E");
+}
+
+.carousel-control-prev-icon {
+   background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='transparent' viewBox='0 0 8 8'%3E%3Cpath d='M1.5 0l-1.5 1.5 3.5 3.5-3.5 3.5 1.5 1.5 4-4-4-4z'/%3E%3C/svg%3E");
+}
+
+
+
+/* For Video Section styling */
+
+.play-video{
+    padding: 0em;
+    height:34em;
+    /* box-shadow: 1px 1px 2em rgb(177, 177, 177);  */
+}
+
+.video-options{
+    width: 100%;
+    height: 7em;
+}
+
+.video-title{
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    text-align: justify;
+    font-size: 1.3em;
+    letter-spacing: 0px;
+    padding: 1em 0em;
+    font-family:'Times New Roman', Times, serif;
+}
+
+.video-options:hover{
+      box-shadow: 1px 1px 10px rgb(214, 214, 214); 
+      transform: scale(1.05);
+}
+
+
+/* Promotions section  */
+
+.promotion-item{
+    box-shadow: 1px 1px 20px rgb(169, 124, 124); 
+    border-radius: 1em;
+    width: 17rem;
+    overflow: hidden;
+}
+
+.promo-text{
+    font-size: 1.5em;
+    font-weight: 500;
+    text-align: center;
+}
+
+.promotion{
+    display: flex; 
+    flex-direction: row;
+    justify-content: center;
+}
